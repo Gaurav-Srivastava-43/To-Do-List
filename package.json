@@ -1,0 +1,17 @@
+{
+  "name": "todolistproject",
+  "version": "1.0.0",
+  "description": "This is a Simple To-Do List App",
+  "license": "ISC",
+  "author": "Gaurav Srivastava",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "tailwindcss": "^4.1.12"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="special.css">
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>To-Do List</title>
+    
+</head>
+<body class="bg-gray-800 pt-5 flex flex-col justify-center items-center font-serif">
+    <!-- To-Do list box -->
+    <div class="main-card w-xl bg-gray-700 rounded-2xl shadow-2xl p-3 ">
+        <h1 class="font-extrabold text-center text-white text-3xl">To-Do List</h1>
+        <!-- Add task input & add button -->
+        <div class="flex justify-center items-center mt-4" id="add-task-box">
+            <input type="text" placeholder="Enter New Task" id="task-input" class="bg-blue-200 w-9/12 placeholder-gray-400 rounded-2xl p-2 shadow-2xl">
+            <button id="add-task-btn" class="bg-blue-600 rounded-2xl p-2 px-4 ml-1.5 text-amber-50 shadow-2xl hover:bg-blue-400">Add</button>
+        </div>
+        <!-- Task List -->
+        <div class="list-box">
+            <ul id="task-list" class="flex flex-col justify-center items-center m-2">
+                <!-- HERE THE TASKS WILL BE ADDED -->
+            </ul>
+        </div>
+    </div>  
+    <div class="mt-5 w-xl bg-blue-200 rounded-2xl shadow-2xl p-6 ">
+        <h2 class="font-extrabold text-center text-white text-2xl">How to Use ?</h2>
+        <ul class="text-white list-disc">
+            <li>Write the task in the provided top textbox and click on ADD button to add a task.</li>
+            <li>Click on the task when it is completed (Displayed as tick in circle at the left)</li>
+            <li>To Edit a Task : 
+                <ol class="text-white list-decimal">
+                    <li>Click on EDIT button below the task.</li>
+                    <li>Click on Task to start editing.</li>
+                    <li>Once done updation, click on SET button (Necessary step to save changes)</li>
+                </ol>
+            </li>
+            <li>To Delete a Task : Click on DELETE button below the task.</li>
+        </ul>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

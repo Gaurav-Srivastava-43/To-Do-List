@@ -1,0 +1,5 @@
+@import "tailwindcss";
+.complete {
+    text-decoration: line-through;
+    font-style: italic;
+  }
